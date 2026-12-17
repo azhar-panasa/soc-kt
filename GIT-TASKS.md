@@ -45,7 +45,8 @@ Work through the levels in order. Each level teaches one idea, and each one need
 Each person adds **their own new file**, so nobody gets in anyone's way.
 
 ```
-git switch -c dev/<name>-intro
+git branch <branch-name>
+git checkout <brnach-name>
 ```
 Create `team/<name>.md` with your name, your role, and one fun fact. Then:
 ```
